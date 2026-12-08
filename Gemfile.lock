@@ -1,7 +1,7 @@
 GIT
   remote: https://github.com/DEFRA/waste-carriers-engine
-  revision: 3a2881cd22365422155dc18f48128bb8d62f21a1
-  branch: main
+  revision: bab4790a4f462337c44006040fc58ec106bcdafa
+  branch: feat/4373-create-registration-endpoints
   specs:
     waste_carriers_engine (0.0.1)
       aasm (~> 5.5.0)
