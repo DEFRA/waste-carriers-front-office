@@ -2,7 +2,22 @@
 
 ## [Unreleased](https://github.com/defra/waste-carriers-front-office/tree/HEAD)
 
-[Full Changelog](https://github.com/defra/waste-carriers-front-office/compare/v1.30.9...HEAD)
+[Full Changelog](https://github.com/defra/waste-carriers-front-office/compare/v1.30.10...HEAD)
+
+**Merged pull requests:**
+
+- Bump websocket-driver from 0.9.1 to 0.9.2 [\#1776](https://github.com/DEFRA/waste-carriers-front-office/pull/1776) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Bump rubocop-rspec from 3.10.2 to 3.11.0 [\#1775](https://github.com/DEFRA/waste-carriers-front-office/pull/1775) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Bump waste\_carriers\_engine from `04dbba0` to `3a2881c` [\#1773](https://github.com/DEFRA/waste-carriers-front-office/pull/1773) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Bump websocket-driver from 0.9.0 to 0.9.1 [\#1772](https://github.com/DEFRA/waste-carriers-front-office/pull/1772) ([dependabot[bot]](https://github.com/apps/dependabot))
+- Bump addressable from 2.9.2 to 2.10.0 [\#1771](https://github.com/DEFRA/waste-carriers-front-office/pull/1771) ([dependabot[bot]](https://github.com/apps/dependabot))
+- \[RUBY-4610\] Upgrade to Ruby 4 [\#1770](https://github.com/DEFRA/waste-carriers-front-office/pull/1770) ([tobyprivett](https://github.com/tobyprivett))
+- Bump waste\_carriers\_engine from `c9662e5` to `04dbba0` [\#1769](https://github.com/DEFRA/waste-carriers-front-office/pull/1769) ([dependabot[bot]](https://github.com/apps/dependabot))
+- \[RUBY-4493\] Update defra\_ruby\_template to 6.6.0 [\#1734](https://github.com/DEFRA/waste-carriers-front-office/pull/1734) ([jjromeo](https://github.com/jjromeo))
+
+## [v1.30.10](https://github.com/defra/waste-carriers-front-office/tree/v1.30.10) (2026-11-20)
+
+[Full Changelog](https://github.com/defra/waste-carriers-front-office/compare/v1.30.9...v1.30.10)
 
 **Implemented enhancements:**
 
@@ -10,6 +25,7 @@
 
 **Merged pull requests:**
 
+- Update CHANGELOG [\#1768](https://github.com/DEFRA/waste-carriers-front-office/pull/1768) ([tobyprivett](https://github.com/tobyprivett))
 - Avoid pinning ruby version in README [\#1767](https://github.com/DEFRA/waste-carriers-front-office/pull/1767) ([tobyprivett](https://github.com/tobyprivett))
 - \[RUBY-4602\] Update to ruby 3.4.13 [\#1765](https://github.com/DEFRA/waste-carriers-front-office/pull/1765) ([tobyprivett](https://github.com/tobyprivett))
 - Bump waste\_carriers\_engine from `95c4913` to `c9662e5` [\#1764](https://github.com/DEFRA/waste-carriers-front-office/pull/1764) ([dependabot[bot]](https://github.com/apps/dependabot))
