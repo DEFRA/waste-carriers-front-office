@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/DEFRA/waste-carriers-engine
-  revision: 3a2881cd22365422155dc18f48128bb8d62f21a1
+  revision: 856f2f45f91f0d8dcdccf380736713cdaf9dfa85
   branch: main
   specs:
     waste_carriers_engine (0.0.1)
@@ -244,7 +244,7 @@ GEM
     dotenv-rails (3.2.0)
       dotenv (= 3.2.0)
       railties (>= 6.1)
-    drb (2.2.3)
+    drb (2.3.0)
     erb (6.0.7)
     erubi (1.13.1)
     execjs (2.10.2)
