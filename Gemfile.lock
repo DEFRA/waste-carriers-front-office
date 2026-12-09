@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/DEFRA/waste-carriers-engine
-  revision: 856f2f45f91f0d8dcdccf380736713cdaf9dfa85
+  revision: f134ca98c29fcc0c7ac2e96957f0d390016132af
   branch: main
   specs:
     waste_carriers_engine (0.0.1)
@@ -408,7 +408,7 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0)
+    prism (2.2.0)
     protocol-hpack (1.5.1)
     protocol-http (0.72.1)
     protocol-http1 (0.41.1)
